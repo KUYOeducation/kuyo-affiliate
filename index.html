@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#f5f7f2">
 <title>KUYO Affiliates</title>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 <script defer src="app.js"></script>
 </head>
 <body>
@@ -36,8 +36,15 @@
 <h1>Let's get started.</h1><p>Tell us how you plan to introduce KUYO to families.</p><form id="profile-form"><label>Affiliate type<select name="affiliate_type"><option value="independent">Independent affiliate</option><option value="creator">Content creator</option><option value="school">School</option><option value="community">Community organization</option></select></label><button type="submit">Continue</button></form><button class="text-button" data-logout>Sign out</button>
 </section>
 <section class="panel" id="dashboard" hidden>
-<p class="eyebrow">Your affiliate space</p><h1 id="welcome">Welcome.</h1><p id="account-status"></p><div class="detail"><span>Your referral code</span><strong id="referral-code"></strong><button class="secondary" id="copy-code">Copy code</button></div>
-<section class="dashboard-stats" aria-label="Affiliate performance" aria-live="polite"><h2>Your referrals</h2><div class="stats-grid"><div class="stat"><span>Total referrals</span><strong id="total-referrals">—</strong></div><div class="stat"><span>Converted referrals</span><strong id="total-conversions">—</strong></div></div><h2>Your earnings</h2><div class="stats-grid"><div class="stat"><span>Pending earnings</span><strong id="pending-earnings">—</strong></div><div class="stat"><span>Available commissions</span><strong id="available-earnings">—</strong></div><div class="stat stat-wide"><span>Total payouts</span><strong id="total-paid">—</strong></div></div><p class="stats-note">Commission totals are before adjustments and payout reservations.</p><button class="text-button" id="refresh-dashboard">Refresh totals</button></section><button class="text-button" data-logout>Sign out</button>
+<div class="dashboard-heading"><div><p class="eyebrow">Your affiliate space</p><h1 id="welcome">Welcome.</h1></div><button class="text-button signout" data-logout>Sign out</button></div>
+<p id="account-status"></p>
+<div class="detail referral-detail"><div><span>Your referral code</span><strong id="referral-code"></strong></div><button class="secondary" id="copy-code">Copy code</button></div>
+<section class="dashboard-stats" aria-label="Affiliate performance" aria-live="polite">
+<div class="section-heading"><h2>Your referrals</h2><button class="text-button" id="refresh-dashboard">Refresh totals</button></div>
+<div class="stats-grid"><div class="stat"><span>Total referrals</span><strong id="total-referrals">—</strong></div><div class="stat"><span>Converted referrals</span><strong id="total-conversions">—</strong></div></div>
+<h2>Your earnings</h2><div class="earnings-list"><div class="stat"><span>Pending earnings</span><strong id="pending-earnings">—</strong></div><div class="stat"><span>Available commissions</span><strong id="available-earnings">—</strong></div><div class="stat"><span>Total payouts</span><strong id="total-paid">—</strong></div></div>
+<p class="stats-note">Commission totals are before adjustments and payout reservations.</p>
+</section>
 </section>
 <p id="notice" role="status" aria-live="polite" hidden></p>
 <footer>Learning for every child.</footer>
