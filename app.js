@@ -1,3 +1,4 @@
+
 "use strict";
 const API="https://x58r-xped-p4y6.n7e.xano.io/api:EzRM01j8";
 const KEY="kuyo_affiliate_session";
