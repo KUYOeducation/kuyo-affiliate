@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f5f7f2">
+<title>KUYO Affiliates</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<main class="shell">
+<header class="brand"><span class="wordmark">kuyo<span>.</span></span><span class="brand-label">AFFILIATES</span></header>
+<section class="panel" id="login">
+<p class="eyebrow">Your affiliate account</p><h1>Welcome back.</h1><p>Sign in to your KUYO affiliate account.</p>
+<form id="login-form"><label>Email address<input name="email" type="email" autocomplete="email" required></label><label>Password<input name="password" type="password" autocomplete="current-password" required></label><button type="submit">Sign in</button></form>
+<button class="text-button" data-screen="forgot">Forgot password?</button><p class="switch">New to KUYO Affiliates? <button class="text-button" data-screen="register">Create account</button></p>
+</section>
+<section class="panel" id="register" hidden>
+<p class="eyebrow">Join KUYO</p><h1>Make a difference.</h1><p>Help more children discover learning with KUYO.</p>
+<form id="register-form"><label>Full name<input name="full_name" autocomplete="name" required></label><label>Email address<input name="email" type="email" autocomplete="email" required></label><label>Password<input name="password" type="password" autocomplete="new-password" minlength="8" required></label><button type="submit">Create account</button></form><p class="switch">Already registered? <button class="text-button" data-screen="login">Sign in</button></p>
+</section>
+<section class="panel" id="verify" hidden>
+<p class="eyebrow">Account security</p><h1>Verify your email.</h1><p>Confirm your email address to continue.</p><p id="verify-email"></p>
+<button id="send-code" class="secondary">Send verification code</button>
+<form id="verify-form"><label>Verification code<input name="verification_code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" maxlength="6" required></label><button type="submit">Verify email</button></form><button class="text-button" data-logout>Sign out</button>
+</section>
+<section class="panel" id="forgot" hidden>
+<h1>Forgot your password?</h1><p>Enter your account email address.</p><form id="forgot-form"><label>Email address<input name="email" type="email" autocomplete="email" required></label><button type="submit">Request reset code</button></form><button class="text-button" data-screen="reset">Already have a code?</button><button class="text-button" data-screen="login">Back to sign in</button>
+</section>
+<section class="panel" id="reset" hidden>
+<h1>Choose a new password.</h1><form id="reset-form"><label>Email address<input name="email" type="email" autocomplete="email" required></label><label>Reset code<input name="reset_code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" maxlength="6" required></label><label>New password<input name="new_password" type="password" minlength="8" autocomplete="new-password" required></label><button type="submit">Reset password</button></form><button class="text-button" data-screen="login">Back to sign in</button>
+</section>
+<section class="panel" id="profile" hidden>
+<h1>Let's get started.</h1><p>Tell us how you plan to introduce KUYO to families.</p><form id="profile-form"><label>Affiliate type<select name="affiliate_type"><option value="independent">Independent affiliate</option><option value="creator">Content creator</option><option value="school">School</option><option value="community">Community organization</option></select></label><button type="submit">Continue</button></form><button class="text-button" data-logout>Sign out</button>
+</section>
+<section class="panel" id="dashboard" hidden>
+<p class="eyebrow">Your affiliate space</p><h1 id="welcome">Welcome.</h1><p id="account-status"></p><div class="detail"><span>Your referral code</span><strong id="referral-code"></strong><button class="secondary" id="copy-code">Copy code</button></div><button class="text-button" data-logout>Sign out</button>
+</section>
+<p id="notice" role="status" aria-live="polite" hidden></p>
+<footer>Learning for every child.</footer>
+</main>
+</body>
+</html>
